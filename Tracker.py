@@ -9,7 +9,7 @@ class WorkoutTracker:
         pass
 
     def remove_workout(self):
-        pass
+        print("\n--- Удаление записи (save-load branch) ---")
 
     def view_workouts(self):
         pass
