@@ -19,7 +19,7 @@ class WorkoutTracker:
         pass
 
     def view_workouts(self):
-        pass
+        print("\n--- Список тренировок (main) ---")
 
     def save_load(self):
         pass
