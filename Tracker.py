@@ -25,7 +25,7 @@ class WorkoutTracker:
         pass
 
 def main():
-    pass
+    print("Версия из add-workout")
 
 if __name__ == "__main__":
     main()
