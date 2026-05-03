@@ -20,7 +20,7 @@ class WorkoutTracker:
             print("❌ Неверный номер.")
 
     def view_workouts(self):
-        pass
+        print("\n--- Все тренировки (remove-workout branch) ---")
 
     def save_load(self):
         pass
