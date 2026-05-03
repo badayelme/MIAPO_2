@@ -3,7 +3,7 @@ class WorkoutTracker:
         self.workouts = []
 
     def add_workout(self):
-        print("\n--- Добавить тренировку (main версия) ---")
+        print("\n--- Добавить тренировку ---")
 
     def remove_workout(self):
         print("\n--- Удалить тренировку ---")
@@ -21,6 +21,15 @@ class WorkoutTracker:
 
     def view_workouts(self):
         print("\n--- Список тренировок ---")
+        if not self.workouts:
+            print("Тренировок пока нет.")
+            return
+        total = 0
+        for i, w in enumerate(self.workouts, 1):
+            print(f"{i}. 🏋️ {w['name']} | ⏱ {w['duration']} мин | 📅 {w['date']}")
+            total += int(w['duration'])
+        print(f"\n📊 Всего тренировок: {len(self.workouts)}")
+        print(f"⏳ Суммарное время: {total} мин")
 
     def save_load(self):
         pass
