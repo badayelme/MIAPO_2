@@ -6,18 +6,7 @@ class WorkoutTracker:
         print("\n--- Добавить тренировку ---")
 
     def remove_workout(self):
-        print("\n--- Удалить тренировку ---")
-        if not self.workouts:
-            print("❌ Список тренировок пуст.")
-            return
-        for i, w in enumerate(self.workouts, 1):
-            print(f"{i}. {w['name']} | {w['date']}")
-        try:
-            num = int(input("Введите номер для удаления: ")) - 1
-            removed = self.workouts.pop(num)
-            print(f"🗑️ Тренировка '{removed['name']}' удалена.")
-        except (ValueError, IndexError):
-            print("❌ Неверный номер.")
+        print("\n--- Удалить тренировку (main версия) ---")
 
     def view_workouts(self):
         print("\n--- Список тренировок ---")
