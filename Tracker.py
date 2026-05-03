@@ -3,17 +3,7 @@ class WorkoutTracker:
         self.workouts = []
 
     def add_workout(self):
-        print("\n--- Добавить тренировку ---")
-        name = input("Название (бег, качалка и т.д.): ")
-        duration = input("Длительность (мин): ")
-        date = input("Дата (дд.мм.гггг): ")
-        workout = {
-            "name": name,
-            "duration": duration,
-            "date": date
-        }
-        self.workouts.append(workout)
-        print(f"✅ Тренировка '{name}' добавлена!")
+        print("\n--- Добавить тренировку (main версия) ---")
 
     def remove_workout(self):
         print("\n--- Удалить тренировку ---")
@@ -31,7 +21,6 @@ class WorkoutTracker:
 
     def view_workouts(self):
         print("\n--- Список тренировок ---")
-
 
     def save_load(self):
         pass
