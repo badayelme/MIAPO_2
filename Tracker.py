@@ -3,7 +3,7 @@ class WorkoutTracker:
         self.workouts = []
 
     def add_workout(self):
-        pass
+        print("\n--- Новая тренировка (view-workouts branch) ---")
 
     def remove_workout(self):
         pass
